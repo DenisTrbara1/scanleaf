@@ -22,7 +22,7 @@ export function Footer() {
               Scanleaf
             </p>
             <p>
-              Scanned PDFs and books, in X languages, to clean Markdown for
+              Scanned PDFs and books, in 50+ languages, to clean Markdown for
               Obsidian and AI.
             </p>
           </div>

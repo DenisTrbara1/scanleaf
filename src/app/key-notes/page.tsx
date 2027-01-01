@@ -39,7 +39,7 @@ export default function KeyNotesPage() {
         with your audience in one message.
       </p>
       <p>
-        It handles talks and handouts in X languages, which helps if your event
+        It handles talks and handouts in 50+ languages, which helps if your event
         has speakers from different places.
       </p>
 
