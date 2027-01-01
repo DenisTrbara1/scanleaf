@@ -27,7 +27,7 @@ export default function ThesisScanPage() {
         the file into Obsidian and your whole thesis becomes searchable,
         linkable and easy to quote in your next paper. It also works on the
         sources you collect: journal articles, old reports and scanned book
-        chapters in English or Indonesian.
+        chapters in X languages.
       </p>
 
       <h2>Made for students and researchers</h2>

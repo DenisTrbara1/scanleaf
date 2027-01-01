@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     absolute: "Scanleaf — Scanned PDFs and books to clean Markdown",
   },
   description:
-    "Scanned PDFs and books, including Indonesian, to clean Markdown for Obsidian and AI.",
+    "Scanned PDFs and books, in X languages, to clean Markdown for Obsidian and AI.",
 };
 
 const features = [
@@ -34,7 +34,7 @@ const features = [
   },
   {
     title: "Works on scans, in many languages",
-    text: "Old copies, uneven margins and faded pages are normal here. Indonesian and English come first.",
+    text: "Old copies, uneven margins and faded pages are normal here. We read scans in X languages.",
     icon: (
       <svg
         width="24"
@@ -91,9 +91,9 @@ const useCases = [
     text: "Save the cookbook pages that matter before the paper gives up.",
   },
   {
-    href: "/church-notes",
-    title: "Church notes and talks",
-    text: "Talks, study guides and handouts in one searchable place.",
+    href: "/key-notes",
+    title: "Keynotes and talks",
+    text: "Keynote slides, talk handouts and speaker notes in one searchable place.",
   },
   {
     href: "/dokumen-indonesia",
@@ -110,7 +110,7 @@ export default function HomePage() {
         <div className="wrap">
           <p className="eyebrow">Early access</p>
           <h1>
-            Scanned PDFs and books, including Indonesian, to{" "}
+            Scanned PDFs and books, in X languages, to{" "}
             <span className="accent">clean Markdown</span> for Obsidian and AI.
           </h1>
           <p className="lead">

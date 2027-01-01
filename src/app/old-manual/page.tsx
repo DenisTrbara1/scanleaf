@@ -34,7 +34,7 @@ export default function OldManualPage() {
       <p>
         Put all your manuals in Obsidian and link them to your project notes.
         Ask an AI chat to find the maintenance interval or compare two models.
-        It works on English and Indonesian manuals, including old printed books
+        It works on manuals in X languages, including old printed books
         with yellowed pages and uneven margins.
       </p>
 

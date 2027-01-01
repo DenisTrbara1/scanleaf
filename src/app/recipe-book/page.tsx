@@ -16,7 +16,7 @@ export default function RecipeBookPage() {
     >
       <h2>Recipes should not be trapped in a scan</h2>
       <p>
-        Family recipe books are often a mix of typed pages, printed church
+        Family recipe books are often a mix of typed pages, printed community
         cookbooks and photocopies passed between relatives. The pages fade. The
         binding breaks. A scan saves the look, but you cannot search it for
         &ldquo;cinnamon&rdquo; or send one recipe to your sister as plain text.
