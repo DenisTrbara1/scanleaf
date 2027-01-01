@@ -96,7 +96,7 @@ const useCases = [
     text: "Keynote slides, talk handouts and speaker notes in one searchable place.",
   },
   {
-    href: "/dokumen-indonesia",
+    href: "/multilanguage-documents",
     title: "Multilanguage documents",
     tag: "50+ languages",
     text: "English, German, Japanese, Hindi, Indonesian, French, Italian, Spanish, Portuguese, Russian, Mandarin and more.",
