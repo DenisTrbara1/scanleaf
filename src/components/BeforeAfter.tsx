@@ -19,8 +19,8 @@ export function BeforeAfter() {
               <div className="scan-stain" />
               <div className="scan-stamp">SCAN</div>
 
-              <p className="scan-title">LAPORAN KEGIATAN</p>
-              <p className="scan-sub">BAB 3 — CATATAN LAPANGAN</p>
+              <p className="scan-title">FIELD REPORT</p>
+              <p className="scan-sub">CHAPTER 3 — FIELD NOTES</p>
 
               <div className="scan-lines">
                 <span style={{ width: "96%" }} />
@@ -32,26 +32,26 @@ export function BeforeAfter() {
               <table className="scan-table">
                 <thead>
                   <tr>
-                    <th>Kegiatan</th>
-                    <th>Peserta</th>
-                    <th>Selesai</th>
+                    <th>Activity</th>
+                    <th>People</th>
+                    <th>Done</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td>Diskusi</td>
+                    <td>Discussion</td>
                     <td>24</td>
-                    <td>Ya</td>
+                    <td>Yes</td>
                   </tr>
                   <tr>
-                    <td>Lokakarya</td>
+                    <td>Workshop</td>
                     <td>18</td>
-                    <td>Ya</td>
+                    <td>Yes</td>
                   </tr>
                   <tr>
-                    <td>Presentasi</td>
+                    <td>Presentation</td>
                     <td>31</td>
-                    <td>Belum</td>
+                    <td>No</td>
                   </tr>
                 </tbody>
               </table>
@@ -73,26 +73,26 @@ export function BeforeAfter() {
             <p className="panel-label">After · clean Markdown</p>
             <pre className="md-code">
               <code>
-                <span className="tok-h"># Laporan Kegiatan</span>
+                <span className="tok-h"># Field Report</span>
                 {"\n"}
                 {"\n"}
-                <span className="tok-h">## Ringkasan</span>
+                <span className="tok-h">## Summary</span>
                 {"\n"}
-                Kegiatan berjalan lancar. Tiga tim{"\n"}
-                mengikuti lokakarya di lapangan.{"\n"}
+                The activity ran well. Three teams{"\n"}
+                joined the field workshop.{"\n"}
                 {"\n"}
-                <span className="tok-h">## Peserta</span>
+                <span className="tok-h">## Attendees</span>
                 {"\n"}
                 {"\n"}
-                <span className="tok-muted">| Kegiatan   | Peserta | Selesai |</span>
+                <span className="tok-muted">| Activity   | People | Done |</span>
                 {"\n"}
-                <span className="tok-muted">| ---------- | ------- | ------- |</span>
+                <span className="tok-muted">| ---------- | ------ | ---- |</span>
                 {"\n"}
-                | Diskusi    | 24      | Ya      |{"\n"}
-                | Lokakarya  | 18      | Ya      |{"\n"}
-                | Presentasi | 31      | Belum   |{"\n"}
+                | Discussion | 24     | Yes  |{"\n"}
+                | Workshop   | 18     | Yes  |{"\n"}
+                | Presentation | 31   | No   |{"\n"}
                 {"\n"}
-                <span className="tok-muted">&gt; Catatan: data diperiksa ulang.</span>
+                <span className="tok-muted">&gt; Note: data was checked again.</span>
               </code>
             </pre>
             <p className="panel-caption">

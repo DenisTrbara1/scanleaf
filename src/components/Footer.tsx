@@ -6,7 +6,7 @@ const useCases = [
   { href: "/old-manual", label: "Old manuals" },
   { href: "/recipe-book", label: "Family recipe books" },
   { href: "/key-notes", label: "Keynotes and talks" },
-  { href: "/dokumen-indonesia", label: "Dokumen Indonesia" },
+  { href: "/dokumen-indonesia", label: "Multilanguage documents" },
 ];
 
 export function Footer() {
@@ -52,7 +52,7 @@ export function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>© 2026 Scanleaf · Early access demand test</p>
+          <p>© 2027 Scanleaf · Early access demand test</p>
           <p>No cookies. No tracking. No payment taken yet.</p>
         </div>
       </div>

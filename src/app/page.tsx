@@ -97,9 +97,9 @@ const useCases = [
   },
   {
     href: "/dokumen-indonesia",
-    title: "Dokumen Indonesia",
-    tag: "Bahasa Indonesia",
-    text: "Laporan, buku dan arsip hasil pindai menjadi Markdown yang bersih.",
+    title: "Multilanguage documents",
+    tag: "50+ languages",
+    text: "English, German, Japanese, Hindi, Indonesian, French, Italian, Spanish, Portuguese, Russian, Mandarin and more.",
   },
 ];
 
