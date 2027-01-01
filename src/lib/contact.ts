@@ -1,7 +1,8 @@
 // ============================================================================
 // CHANGE THIS EMAIL ADDRESS TO UPDATE EVERY BUTTON AND FORM ON THE SITE.
 // ============================================================================
-export const CONTACT_EMAIL = "denistrbara@gmail.com";
+// Forwarded to denistrbara@gmail.com by Cloudflare Email Routing.
+export const CONTACT_EMAIL = "hello@scanleaf.app";
 
 export const RESERVE_SUBJECT = "Reserve 500 pages — $6 founding offer";
 export const NOTIFY_SUBJECT = "Notify me: PDF to Markdown";
