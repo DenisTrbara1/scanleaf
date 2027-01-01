@@ -14,6 +14,23 @@ export default function RecipeBookPage() {
       kicker="For families and home cooks"
       title="Family recipe books and cookbooks to Markdown"
       lead="Keep Grandma's cookbook readable forever, in a file you can search, share and cook from."
+      related={[
+        {
+          href: "/scanned-pdf-to-markdown",
+          title: "Scanned PDF to Markdown",
+          text: "How a scan becomes a finished file.",
+        },
+        {
+          href: "/pdf-to-obsidian",
+          title: "PDF to Obsidian",
+          text: "Keep every recipe in one vault.",
+        },
+        {
+          href: "/multilanguage-documents",
+          title: "Multilanguage documents",
+          text: "Recipes from every side of the family.",
+        },
+      ]}
     >
       <h2>Recipes should not be trapped in a scan</h2>
       <p>

@@ -14,6 +14,23 @@ export default function KeyNotesPage() {
       kicker="For speakers and event teams"
       title="Keynotes, talks and PDFs to Markdown"
       lead="Turn keynote slides, talk handouts and scanned speaker notes into clean text you can search, quote and share."
+      related={[
+        {
+          href: "/pdf-to-obsidian",
+          title: "PDF to Obsidian",
+          text: "Keep your talks and notes in one vault.",
+        },
+        {
+          href: "/make-pdf-searchable",
+          title: "Make a scanned PDF searchable",
+          text: "Find a quote from an old handout.",
+        },
+        {
+          href: "/scanned-pdf-to-markdown",
+          title: "Scanned PDF to Markdown",
+          text: "How a scan becomes a finished file.",
+        },
+      ]}
     >
       <h2>Good talks should be easy to find again</h2>
       <p>

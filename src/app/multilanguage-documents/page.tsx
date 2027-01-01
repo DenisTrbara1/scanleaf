@@ -14,6 +14,23 @@ export default function MultilanguagePage() {
       kicker="For readers, teams and archives in any language"
       title="Scanned documents in 50+ languages, to clean Markdown"
       lead="Reports, books, letters and old archives in the languages you use. Turn them into text you can search, copy and use again."
+      related={[
+        {
+          href: "/scanned-pdf-to-markdown",
+          title: "Scanned PDF to Markdown",
+          text: "How a scan becomes a finished file.",
+        },
+        {
+          href: "/make-pdf-searchable",
+          title: "Make a scanned PDF searchable",
+          text: "Find words in old files from any language.",
+        },
+        {
+          href: "/thesis-scan",
+          title: "Scanned thesis and papers",
+          text: "Sources and papers you need to quote.",
+        },
+      ]}
     >
       <h2>The same problem, in every language</h2>
       <p>

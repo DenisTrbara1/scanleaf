@@ -14,6 +14,23 @@ export default function OldManualPage() {
       kicker="For workshops, offices and archives"
       title="Old manuals, clean Markdown"
       lead="Give your workshop, office or archive the manual it deserves: searchable text instead of a blurry scan."
+      related={[
+        {
+          href: "/make-pdf-searchable",
+          title: "Make a scanned PDF searchable",
+          text: "Find one value in a long manual fast.",
+        },
+        {
+          href: "/scanned-pdf-to-markdown",
+          title: "Scanned PDF to Markdown",
+          text: "How a scan becomes a finished file.",
+        },
+        {
+          href: "/pdf-to-obsidian",
+          title: "PDF to Obsidian",
+          text: "Link manuals to your project notes.",
+        },
+      ]}
     >
       <h2>When the paper is falling apart</h2>
       <p>

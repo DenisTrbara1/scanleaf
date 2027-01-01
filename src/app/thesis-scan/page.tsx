@@ -14,6 +14,23 @@ export default function ThesisScanPage() {
       kicker="For students and researchers"
       title="Turn your scanned thesis into clean Markdown"
       lead="Old papers, bound theses and library scans should be easy to search, quote and reuse. Make them clean text."
+      related={[
+        {
+          href: "/scanned-pdf-to-markdown",
+          title: "Scanned PDF to Markdown",
+          text: "How the process works, start to finish.",
+        },
+        {
+          href: "/pdf-to-obsidian",
+          title: "PDF to Obsidian",
+          text: "Keep your chapter notes in your vault.",
+        },
+        {
+          href: "/multilanguage-documents",
+          title: "Multilanguage documents",
+          text: "Sources from other places, in 50+ languages.",
+        },
+      ]}
     >
       <h2>Your research, finally searchable</h2>
       <p>

@@ -2,14 +2,11 @@ import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
-// Live domain (Vercel redirects scanleaf.app to www). Change this if the primary
-// domain changes. Next uses it to make the shared-link image URL absolute.
-const siteUrl = "https://www.scanleaf.app";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Scanleaf — Scanned PDFs and books to clean Markdown",
     template: "%s · Scanleaf",
@@ -19,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: "Scanleaf",
-    url: siteUrl,
+    url: SITE_URL,
     title: "Scanleaf — Scanned PDFs and books to clean Markdown",
     description:
       "Scanned PDFs and books, in 50+ languages, to clean Markdown for Obsidian and AI.",

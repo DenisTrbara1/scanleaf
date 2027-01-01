@@ -2,6 +2,9 @@ import Link from "next/link";
 import { CONTACT_EMAIL } from "@/lib/contact";
 
 const useCases = [
+  { href: "/scanned-pdf-to-markdown", label: "Scanned PDF to Markdown" },
+  { href: "/pdf-to-obsidian", label: "PDF to Obsidian" },
+  { href: "/make-pdf-searchable", label: "Make a PDF searchable" },
   { href: "/thesis-scan", label: "Scanned thesis and papers" },
   { href: "/old-manual", label: "Old manuals" },
   { href: "/recipe-book", label: "Family recipe books" },
