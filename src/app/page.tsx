@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     absolute: "Scanleaf — Scanned PDFs and books to clean Markdown",
   },
   description:
-    "Scanned PDFs and books, in X languages, to clean Markdown for Obsidian and AI.",
+    "Scanned PDFs and books, in 50+ languages, to clean Markdown for Obsidian and AI.",
 };
 
 const features = [
@@ -34,7 +34,7 @@ const features = [
   },
   {
     title: "Works on scans, in many languages",
-    text: "Old copies, uneven margins and faded pages are normal here. We read scans in X languages.",
+    text: "Old copies, uneven margins and faded pages are normal here. We read scans in 50+ languages.",
     icon: (
       <svg
         width="24"
@@ -110,7 +110,7 @@ export default function HomePage() {
         <div className="wrap">
           <p className="eyebrow">Early access</p>
           <h1>
-            Scanned PDFs and books, in X languages, to{" "}
+            Scanned PDFs and books, in 50+ languages, to{" "}
             <span className="accent">clean Markdown</span> for Obsidian and AI.
           </h1>
           <p className="lead">

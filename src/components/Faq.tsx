@@ -7,7 +7,7 @@ export const defaultFaq: FaqItem[] = [
   },
   {
     q: "Which languages do you support?",
-    a: "Scanleaf reads scans in X languages. Clear printed text works best. Tell us which languages you need and we will test them.",
+    a: "Scanleaf reads scans in 50+ languages. Clear printed text works best. Tell us which languages you need and we will test them.",
   },
   {
     q: "What about handwritten text?",
