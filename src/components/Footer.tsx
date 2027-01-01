@@ -6,7 +6,7 @@ const useCases = [
   { href: "/old-manual", label: "Old manuals" },
   { href: "/recipe-book", label: "Family recipe books" },
   { href: "/key-notes", label: "Keynotes and talks" },
-  { href: "/dokumen-indonesia", label: "Multilanguage documents" },
+  { href: "/multilanguage-documents", label: "Multilanguage documents" },
 ];
 
 export function Footer() {
