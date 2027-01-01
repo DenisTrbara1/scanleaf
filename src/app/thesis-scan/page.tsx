@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import { UseCasePage } from "@/components/UseCasePage";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Scanned thesis and papers to Markdown",
   description:
     "Turn a scanned thesis, journal article or old paper into clean Markdown you can search in Obsidian and use with AI.",
-};
+  path: "/thesis-scan",
+});
 
 export default function ThesisScanPage() {
   return (

@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import { UseCasePage } from "@/components/UseCasePage";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Scanned documents in 50+ languages to clean Markdown",
   description:
     "Turn scanned reports, books, manuals and archives in 50+ languages into clean Markdown for Obsidian and AI.",
-};
+  path: "/multilanguage-documents",
+});
 
 export default function MultilanguagePage() {
   return (
@@ -44,8 +45,9 @@ export default function MultilanguagePage() {
         Pick the document you most want to read again. Reserve 500 pages now
         and send it when the tool opens. A free test is also coming soon: 3
         pages a day. Reserve before launch and your first 500 pages cost $6
-        (normal price $9), and credits never expire. If the result is not
-        clean, tell us. Your feedback shapes what we build next.
+        (normal price $9), and credits never expire.
+        If the result is not clean, tell us. Your feedback shapes what we build
+        next.
       </p>
     </UseCasePage>
   );

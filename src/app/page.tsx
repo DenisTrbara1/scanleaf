@@ -3,14 +3,15 @@ import Link from "next/link";
 import { BeforeAfter } from "@/components/BeforeAfter";
 import { Faq } from "@/components/Faq";
 import { enCta, FreeTestPanel, PricePanel } from "@/components/Sections";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: {
-    absolute: "Scanleaf — Scanned PDFs and books to clean Markdown",
-  },
+export const metadata: Metadata = pageMetadata({
+  title: "Scanleaf — Scanned PDFs and books to clean Markdown",
   description:
     "Scanned PDFs and books, in 50+ languages, to clean Markdown for Obsidian and AI.",
-};
+  path: "/",
+  absoluteTitle: true,
+});
 
 const features = [
   {

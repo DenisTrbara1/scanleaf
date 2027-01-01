@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import { UseCasePage } from "@/components/UseCasePage";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Family recipe books and cookbooks to Markdown",
   description:
     "Turn scanned recipe books and family cookbooks into clean Markdown you can search, share and cook from.",
-};
+  path: "/recipe-book",
+});
 
 export default function RecipeBookPage() {
   return (

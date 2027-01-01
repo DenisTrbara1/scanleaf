@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import { UseCasePage } from "@/components/UseCasePage";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Old product and equipment manuals to Markdown",
   description:
     "Turn scanned equipment manuals, parts lists and spec tables into clean, searchable Markdown for Obsidian and AI.",
-};
+  path: "/old-manual",
+});
 
 export default function OldManualPage() {
   return (

@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import { UseCasePage } from "@/components/UseCasePage";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Keynotes, talks and PDFs to Markdown",
   description:
     "Turn conference keynotes, talk handouts and scanned speaker notes into clean Markdown you can search, quote and share.",
-};
+  path: "/key-notes",
+});
 
 export default function KeyNotesPage() {
   return (
