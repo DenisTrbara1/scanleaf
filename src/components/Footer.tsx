@@ -5,7 +5,7 @@ const useCases = [
   { href: "/thesis-scan", label: "Scanned thesis and papers" },
   { href: "/old-manual", label: "Old manuals" },
   { href: "/recipe-book", label: "Family recipe books" },
-  { href: "/church-notes", label: "Church notes and talks" },
+  { href: "/key-notes", label: "Keynotes and talks" },
   { href: "/dokumen-indonesia", label: "Dokumen Indonesia" },
 ];
 
@@ -22,8 +22,8 @@ export function Footer() {
               Scanleaf
             </p>
             <p>
-              Scanned PDFs and books, including Indonesian, to clean Markdown
-              for Obsidian and AI.
+              Scanned PDFs and books, in X languages, to clean Markdown for
+              Obsidian and AI.
             </p>
           </div>
           <div className="footer-col">

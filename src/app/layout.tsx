@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s · Scanleaf",
   },
   description:
-    "Scanned PDFs and books, including Indonesian, to clean Markdown for Obsidian and AI.",
+    "Scanned PDFs and books, in X languages, to clean Markdown for Obsidian and AI.",
 };
 
 export const viewport: Viewport = {
