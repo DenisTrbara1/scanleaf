@@ -4,9 +4,9 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import "./globals.css";
 
-// Change this when the site moves to its own domain (for example https://scanleaf.app).
-// Next uses it to make the shared-link image URL absolute.
-const siteUrl = "https://scanleaf-three.vercel.app";
+// Live domain (Vercel redirects scanleaf.app to www). Change this if the primary
+// domain changes. Next uses it to make the shared-link image URL absolute.
+const siteUrl = "https://www.scanleaf.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
