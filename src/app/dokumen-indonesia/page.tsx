@@ -2,53 +2,50 @@ import type { Metadata } from "next";
 import { UseCasePage } from "@/components/UseCasePage";
 
 export const metadata: Metadata = {
-  title: "Dokumen Indonesia hasil pindai ke Markdown",
+  title: "Scanned documents in 50+ languages to clean Markdown",
   description:
-    "Ubah laporan, buku, manual, dan arsip Indonesia hasil pindai menjadi Markdown yang bersih untuk Obsidian dan AI.",
+    "Turn scanned reports, books, manuals and archives in 50+ languages into clean Markdown for Obsidian and AI.",
 };
 
-export default function DokumenIndonesiaPage() {
+export default function MultilanguagePage() {
   return (
     <UseCasePage
-      lang="id"
-      kicker="Untuk pengguna di Indonesia"
-      title="Dokumen Indonesia hasil pindai menjadi Markdown yang bersih"
-      lead="Laporan lama, buku, manual, dan arsip keluarga hasil pindai. Jadikan teks yang bisa dicari, disalin, dan dipakai lagi."
+      kicker="For readers, teams and archives in any language"
+      title="Scanned documents in 50+ languages, to clean Markdown"
+      lead="Reports, books, letters and old archives in the languages you use. Turn them into text you can search, copy and use again."
     >
-      <h2>Masalah yang sama, di mana saja</h2>
+      <h2>The same problem, in every language</h2>
       <p>
-        Banyak dokumen penting di Indonesia hanya ada sebagai hasil pindai:
-        laporan kegiatan, buku pinjaman perpustakaan, manual peralatan, dan
-        arsip keluarga. File seperti ini sulit dicari. Teksnya tidak bisa
-        disalin. Converter gratis sering mengacak judul, menggabungkan kolom,
-        dan memecah tabel.
+        Important papers often exist only as scans: reports, library books,
+        manuals, letters and family records. Some are in a language you speak
+        every day. Some are in a second language you read slowly. Search tools
+        cannot see inside them. Copying takes forever. Free converters scramble
+        accents, mix columns and break tables.
       </p>
       <p>
-        Scanleaf membaca halaman pindai dan mengembalikan Markdown yang bersih.
-        Judul bab menjadi heading. Daftar tetap urut. Tabel kembali menjadi
-        tabel sungguhan. Bahasa Indonesia dikenali dengan baik, termasuk istilah
-        daerah dan singkatan yang sering muncul di dokumen resmi.
-      </p>
-
-      <h2>Untuk Obsidian dan alat AI</h2>
-      <p>
-        Simpan file .md di vault Obsidian Anda, lalu cari satu paragraf dari
-        laporan lima tahun lalu dalam hitungan detik. Salin bagian penting ke
-        catatan atau tempel ke percakapan AI untuk meminta ringkasan. Tidak ada
-        pengaturan yang rumit. Anda cukup mengirim halaman dan menerima file
-        jadi. Tidak perlu belajar menu baru atau membersihkan hasilnya dengan
-        tangan. Alat ini dirancang untuk orang yang hanya ingin file selesai,
-        tanpa mengatur apa pun.
+        Scanleaf reads the scanned page and gives back clean Markdown. Titles
+        become headings. Lists keep their order. Tables come back as real
+        tables. It works in 50+ languages, including English, German, Japanese,
+        Hindi, Indonesian, French, Italian, Spanish, Portuguese, Russian and
+        Mandarin. Mixed-language documents are fine too.
       </p>
 
-      <h2>Mulai dari dokumen terpenting</h2>
+      <h2>Works with Obsidian and AI tools</h2>
       <p>
-        Pilih satu dokumen yang selama ini ingin Anda baca ulang. Pesan 500
-        halaman sekarang, dan kirim dokumen itu saat alatnya dibuka. Uji gratis
-        juga segera hadir, tiga halaman per hari. Harga satu paket hanya $9
-        untuk 500 halaman, dan kreditnya tidak pernah kedaluwarsa. Jika hasilnya
-        belum rapi, beri tahu kami. Masukan Anda membantu kami menentukan fitur
-        berikutnya.
+        Save the .md file in your Obsidian vault and find a paragraph from a
+        report five years old in seconds. Paste a section into an AI chat to
+        summarise it, translate it or compare two sources. There are no
+        settings to learn. You send pages and get a finished file, with no
+        cleanup by hand. It is built for people who just want the file done.
+      </p>
+
+      <h2>Start with your most important document</h2>
+      <p>
+        Pick the document you most want to read again. Reserve 500 pages now
+        and send it when the tool opens. A free test is also coming soon: 3
+        pages a day. One pack costs $9 for 500 pages, and credits never expire.
+        If the result is not clean, tell us. Your feedback shapes what we build
+        next.
       </p>
     </UseCasePage>
   );
