@@ -3,7 +3,7 @@
 // ============================================================================
 export const CONTACT_EMAIL = "denistrbara@gmail.com";
 
-export const RESERVE_SUBJECT = "Reserve 500 pages";
+export const RESERVE_SUBJECT = "Reserve 500 pages — $6 founding offer";
 export const NOTIFY_SUBJECT = "Notify me: PDF to Markdown";
 
 // ----------------------------------------------------------------------------
@@ -26,7 +26,7 @@ export function reserveMailto(): string {
   const body = [
     "Hi,",
     "",
-    "I want to reserve 500 pages for $9. Please tell me when I can pay and upload my scans.",
+    "I want to reserve 500 pages for the founding price of $6 (normal price $9). Please tell me when I can pay and upload my scans.",
     "",
     "Name:",
     "Scans I want to convert (optional):",

@@ -13,7 +13,8 @@ export type CtaCopy = {
 };
 
 export const enCta: CtaCopy = {
-  price: "$9 for 500 pages. Credits never expire.",
+  price:
+    "Founding offer: $6 for the first 500 pages when you reserve before launch. Normal price: $9. Credits never expire.",
   reserve: "Reserve 500 pages",
   free: "Free test coming soon: 3 pages a day.",
   formButton: "Tell me when it opens",
@@ -24,7 +25,8 @@ export const enCta: CtaCopy = {
 };
 
 export const idCta: CtaCopy = {
-  price: "$9 untuk 500 halaman. Kredit tidak pernah kedaluwarsa.",
+  price:
+    "Penawaran perdana: $6 untuk 500 halaman pertama jika Anda memesan sebelum peluncuran. Harga normal: $9. Kredit tidak pernah kedaluwarsa.",
   reserve: "Pesan 500 halaman",
   free: "Uji gratis segera hadir: 3 halaman per hari.",
   formButton: "Beri tahu saya saat dibuka",

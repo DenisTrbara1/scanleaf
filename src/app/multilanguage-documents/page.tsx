@@ -43,9 +43,9 @@ export default function MultilanguagePage() {
       <p>
         Pick the document you most want to read again. Reserve 500 pages now
         and send it when the tool opens. A free test is also coming soon: 3
-        pages a day. One pack costs $9 for 500 pages, and credits never expire.
-        If the result is not clean, tell us. Your feedback shapes what we build
-        next.
+        pages a day. Reserve before launch and your first 500 pages cost $6
+        (normal price $9), and credits never expire. If the result is not
+        clean, tell us. Your feedback shapes what we build next.
       </p>
     </UseCasePage>
   );

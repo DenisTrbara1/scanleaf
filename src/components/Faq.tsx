@@ -14,8 +14,8 @@ export const defaultFaq: FaqItem[] = [
     a: "Handwriting is hard for every tool. Clean printed text works best. We will test handwriting and tell you clearly what works before you pay.",
   },
   {
-    q: "What do I get for $9?",
-    a: "500 pages turned into finished Markdown files. Credits never expire. You pay only when the tool opens, not today.",
+    q: "What does it cost?",
+    a: "Founding offer: $6 for your first 500 pages if you reserve before launch. After launch, the normal price is $9 for 500 pages. Both are turned into finished Markdown files. Credits never expire. You pay only when the tool opens, not today.",
   },
   {
     q: "Will it work with Obsidian and AI tools?",
